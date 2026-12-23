@@ -2,7 +2,7 @@
 title: Chicken vs Eggs vs Dal: Which Is the Best Protein for You?
 seo_title: Chicken vs Eggs vs Dal: Best Protein Source
 description: Chicken, eggs and dal compared for protein per serving, per 100 calories and in a real day of eating, with which one to pick for weight loss or muscle.
-date: 2027-04-07
+date: 2027-05-21
 category: Diet
 author: suman-limbu
 cover_art: protein

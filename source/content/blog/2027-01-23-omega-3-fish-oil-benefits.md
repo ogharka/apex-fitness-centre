@@ -2,7 +2,7 @@
 title: Omega-3 Fish Oil for Gym-Goers: Benefits, Dose and Who Needs It
 seo_title: Omega-3 Fish Oil: Benefits for Gym-Goers
 description: Should you take fish oil? What omega-3 does, the evidence for heart health, joints and recovery, food sources in Nepal, and how to choose a supplement.
-date: 2027-01-23
+date: 2027-02-05
 category: Supplements
 cover_art: check
 products: pole-nutrition-omega-3-fish-oil-1000mg

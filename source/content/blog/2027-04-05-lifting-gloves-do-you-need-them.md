@@ -2,7 +2,7 @@
 title: Lifting Gloves: Do You Need Them? Pros, Cons and Alternatives
 seo_title: Lifting Gloves: Do You Need Them?
 description: Should you wear gloves at the gym? What lifting gloves help with, where they can hurt your grip, and when wrist wraps, chalk or straps are a better choice.
-date: 2027-04-05
+date: 2027-05-18
 category: Training
 author: suman-limbu
 cover_art: dumbbell

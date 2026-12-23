@@ -2,7 +2,7 @@
 title: Bodybuilding Competitions in Nepal: Categories, Federations and How to Start
 seo_title: Bodybuilding Competitions in Nepal: How to Start
 description: How bodybuilding competitions work in Nepal: the national federation, events, categories like men's physique, and how to prepare.
-date: 2027-01-18
+date: 2027-01-29
 category: Competitions
 cover_art: medal
 ---

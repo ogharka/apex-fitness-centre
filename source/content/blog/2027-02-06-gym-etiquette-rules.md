@@ -2,7 +2,7 @@
 title: Gym Etiquette: 15 Unwritten Rules Every Member Should Know
 seo_title: Gym Etiquette: 15 Unwritten Rules for Members
 description: Re-rack your weights, wipe the bench, don't hog machines. 15 simple gym etiquette rules that make the gym better for everyone, especially beginners.
-date: 2027-02-06
+date: 2027-02-19
 category: Gyms in Nepal
 cover_photo: apex-cable-station-and-bench.jpg
 image_alt: Cable station, bench and loaded barbell on the gym floor at Apex Fitness Centre

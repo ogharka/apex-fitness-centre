@@ -2,7 +2,7 @@
 title: 8 Cable Machine Exercises for Beginners (Full Body)
 seo_title: 8 Cable Machine Exercises for Beginners
 description: How to use the cable machine in the gym: 8 easy cable exercises for chest, back, shoulders, arms, glutes and core, with sets, reps and setup tips.
-date: 2027-03-22
+date: 2027-04-27
 category: Training
 author: suman-limbu
 cover_art: dumbbell

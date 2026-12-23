@@ -2,7 +2,7 @@
 title: Can Teenagers Take Protein Powder or Go to the Gym? A Parent's Guide
 seo_title: Protein Powder & Gym for Teenagers: Parent Guide
 description: Is it safe for teenagers to lift weights or take whey? What experts generally advise, food-first nutrition for teens, and supplements to avoid.
-date: 2027-01-16
+date: 2027-01-26
 category: Supplements
 cover_art: tubs
 ---

@@ -2,7 +2,7 @@
 title: High-Protein Meal Prep for Nepali Workers in Japan and Korea
 seo_title: Nepali Meal Prep in Japan and Korea (High Protein)
 description: Easy high-protein meal prep for Nepali workers and students in Japan and South Korea: what to buy, a weekly cooking plan and 5 meals with protein numbers.
-date: 2027-03-10
+date: 2027-04-09
 category: Diet
 author: suman-limbu
 cover_art: thali

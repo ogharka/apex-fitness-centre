@@ -2,7 +2,7 @@
 title: 7 Ways to Stop Knee Pain When Hiking Downhill
 seo_title: Knee Pain Hiking Downhill: 7 Ways to Prevent It
 description: Why your knees hurt on steep descents and 7 practical ways to prevent it on treks in Nepal: poles, pace, leg strength, pack weight and shoes.
-date: 2027-02-27
+date: 2027-03-23
 category: Trekking
 author: suman-limbu
 cover_art: shoe

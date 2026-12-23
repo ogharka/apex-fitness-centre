@@ -2,7 +2,7 @@
 title: Beginner 5K Running Plan: From Walking to Running 5 km in 8 Weeks
 seo_title: Beginner 5K Running Plan (8 Weeks)
 description: Never run before? An 8-week walk-run plan to finish 5 km, with technique tips, shoes, where to run in Nepal, and how to avoid shin pain.
-date: 2027-01-09
+date: 2027-01-15
 category: Training
 author: suman-limbu
 cover_art: shoe

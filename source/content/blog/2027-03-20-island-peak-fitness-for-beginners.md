@@ -2,7 +2,7 @@
 title: Can a Beginner Climb Island Peak? Fitness and Skills You Need
 seo_title: Island Peak for Beginners: Fitness and Skills Needed
 description: Island Peak (Imja Tse, 6,189 m) is often called a beginner peak. What makes it hard, the climbing skills and fitness you need, and a 16-week plan.
-date: 2027-03-20
+date: 2027-04-23
 category: Trekking
 author: suman-limbu
 cover_art: mountain

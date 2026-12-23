@@ -2,7 +2,7 @@
 title: 7 Nepali Breakfast Ideas for Weight Loss (High Protein)
 seo_title: Nepali Breakfast for Weight Loss: 7 Ideas
 description: Seven simple Nepali breakfasts that help with weight loss: eggs, curd, oats, chana and more, with calories and protein for each, plus what to avoid.
-date: 2027-03-03
+date: 2027-03-30
 category: Weight loss
 author: suman-limbu
 cover_art: thali

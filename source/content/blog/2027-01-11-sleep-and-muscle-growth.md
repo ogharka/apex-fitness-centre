@@ -2,7 +2,7 @@
 title: Sleep and Muscle Growth: Why 7 Hours Matters More Than Supplements
 seo_title: Sleep and Muscle Growth: How Much Do You Need?
 description: Sleep is when your body recovers and builds muscle. How much sleep lifters need, what poor sleep does to strength, fat loss and hunger, and sleep tips.
-date: 2027-01-11
+date: 2027-01-19
 category: Training
 author: suman-limbu
 cover_art: clock

@@ -2,7 +2,7 @@
 title: How Many Calories in a Thakali Set? (Veg, Chicken and Mutton)
 seo_title: Thakali Set Calories: Veg, Chicken and Mutton
 description: Estimated calories and protein in a Thakali set, built from each part of the plate, and how to enjoy it while losing weight.
-date: 2027-03-17
+date: 2027-04-20
 category: Diet
 author: suman-limbu
 cover_art: thali

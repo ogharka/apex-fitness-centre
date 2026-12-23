@@ -10,6 +10,9 @@ cover_art: shoe
 
 Stair climbing is one of the cheapest and most effective workouts you can do. **It trains your legs, heart and lungs at the same time, needs no equipment, and it is the best way to train for hills and treks if you live somewhere flat.** Start with 10 to 15 minutes at an easy pace and build to 30 minutes over four weeks.
 
+
+![Members on the treadmills at Apex Fitness Centre, Urlabari. Stair climbing and incline walking train the same climbing muscles](images/apex-members-treadmill-window.jpg)
+
 ## How many calories does stair climbing burn?
 
 The 2024 Compendium of Physical Activities lists stair climbing at these energy levels ([source](https://pacompendium.com/walking/)):

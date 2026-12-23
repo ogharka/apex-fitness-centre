@@ -2,7 +2,7 @@
 title: Budget Meal Prep for Nepali Workers in Malaysia and the Gulf
 seo_title: Nepali Meal Prep in Malaysia and the Gulf
 description: Cheap, high-protein meal prep for Nepali workers in Malaysia, Qatar, Saudi Arabia, UAE and Kuwait: shopping list, shared-kitchen tips and 5 meals.
-date: 2027-03-31
+date: 2027-05-11
 category: Diet
 author: suman-limbu
 cover_art: thali

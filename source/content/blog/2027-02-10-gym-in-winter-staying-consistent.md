@@ -2,7 +2,7 @@
 title: How to Stay Consistent at the Gym in Winter (Nepal Edition)
 seo_title: Staying Consistent at the Gym in Winter
 description: Cold mornings, short days and festival feasts make winter the hardest season for gym-goers in Nepal. Practical tips to keep training through it.
-date: 2027-02-10
+date: 2027-02-26
 category: Gyms in Nepal
 cover_photo: apex-member-smiling-jacket.jpg
 image_alt: Smiling member in a jacket on the training floor at Apex Fitness Centre

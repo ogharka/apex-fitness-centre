@@ -2,7 +2,7 @@
 title: How Hard Is the Manaslu Circuit? Fitness Guide and 10-Week Plan
 seo_title: Manaslu Circuit Trek Fitness: How Hard Is It?
 description: How fit you need to be for the Manaslu Circuit, what makes Larkya La pass hard, and a 10-week training plan you can follow at home or in the gym.
-date: 2027-02-15
+date: 2027-03-05
 category: Trekking
 author: suman-limbu
 cover_art: mountain

@@ -175,6 +175,10 @@ STORE = {"@type": ["SportsActivityLocation", "Store"], "@id": BASE + "/#store", 
          "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "04:30", "closes": "20:30"}],
          "areaServed": {"@type": "Country", "name": "Nepal"}, "sameAs": ["https://www.facebook.com/apexfitcentre", "https://www.pinterest.com/apexfitcentre/"]}
 
+# Thin pages kept out of Google's index (still reachable from the menu). These category pages hold a
+# single product, so they mostly repeat that product's own page. Remove a path to index it again.
+NOINDEX = {"bcaa/", "carnitine-cla/", "omega-3/", "protein-oats/", "weightlifting-belt/"}
+
 def head(title, desc, path, depth, image=None, extra="", ptype="website"):
     root = "../" * depth
     canon = BASE + "/" + path
@@ -187,7 +191,7 @@ def head(title, desc, path, depth, image=None, extra="", ptype="website"):
 {ga_tag()}{adsense_tag(path)}{gsc_tag()}<title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{canon}">
-<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="robots" content="{"noindex,follow" if path in NOINDEX else "index,follow,max-image-preview:large"}">
 <meta name="theme-color" content="#ffffff">
 <link rel="apple-touch-icon" href="{root}assets/apex-icon-180.png">
 <meta property="og:site_name" content="{SITE}">
@@ -429,6 +433,14 @@ def build_home():
 <li><b>Cash on Delivery</b><span>Or Khalti and bank transfer</span></li>
 <li><b>A real gym</b><span>Urlabari-9, Morang, open Sun to Fri</span></li>
 </ul></div></section>
+<section class="sec"><div class="wrap">
+<div class="shead"><span class="label">Learn with Apex</span><h2>Free training and diet help</h2><p>Written by the trainers at our gym in Urlabari, for people training in Nepal. No sign-up, no paywall.</p></div>
+<div class="goals four">
+<a class="goal" href="blog/"><h3>Training and diet articles</h3><p>Workouts, fat loss, muscle gain and Nepali food, explained simply.</p><span>Read the articles &rarr;</span></a>
+<a class="goal" href="food/"><h3>Nepali food calorie chart</h3><p>Calories and protein in dal bhat, momo, roti, chowmein and more.</p><span>See the food chart &rarr;</span></a>
+<a class="goal" href="calculators/"><h3>Fitness calculators</h3><p>Work out your calories, protein, body fat and ideal weight in a minute.</p><span>Use a calculator &rarr;</span></a>
+<a class="goal" href="guides/"><h3>Buying guides</h3><p>How to choose and use creatine, whey and pre-workout without wasting money.</p><span>Read the guides &rarr;</span></a>
+</div></div></section>
 <section class="sec"><div class="wrap">
 <div class="shead"><span class="label">What is your goal?</span><h2>Start with what you want</h2><p>Not sure what to buy? Pick your goal and we will point you to the right product.</p></div>
 <div class="goals">
@@ -1374,7 +1386,7 @@ for old, new in MERGED.items():
                   f'<meta name="robots" content="noindex,follow">'
                   f'<meta http-equiv="refresh" content="0; url=/{new}"></head><body><p>This page has moved: '
                   f'<a href="/{new}">{BASE}/{new}</a></p></body></html>')
-sitemap[:] = [x for x in sitemap if x[0] not in MERGED]
+sitemap[:] = [x for x in sitemap if x[0] not in MERGED and x[0] not in NOINDEX]
 for k in list(pages):
     pages[k] = _fix_imgs(pages[k])
 if "#org" not in pages["gym/"]:

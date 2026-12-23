@@ -2,7 +2,7 @@
 title: Kanchenjunga Base Camp Trek Training Plan (North and South)
 seo_title: Kanchenjunga Base Camp Trek Training Plan
 description: How to get fit for the Kanchenjunga Base Camp trek in eastern Nepal: what makes it hard, a 12-week training plan, altitude, food and a self-test.
-date: 2027-02-22
+date: 2027-03-16
 category: Trekking
 author: suman-limbu
 cover_art: mountain

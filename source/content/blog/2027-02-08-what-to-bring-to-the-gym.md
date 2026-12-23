@@ -2,7 +2,7 @@
 title: What to Bring to the Gym: The Complete Gym Bag Checklist
 seo_title: What to Bring to the Gym: Gym Bag Checklist
 description: The essentials for your gym bag, from water bottle and towel to shoes and padlock, plus useful extras, what to wear, and what to leave at home.
-date: 2027-02-08
+date: 2027-02-23
 category: Gyms in Nepal
 cover_art: bottle
 ---

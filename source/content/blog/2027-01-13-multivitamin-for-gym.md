@@ -2,7 +2,7 @@
 title: Do Gym-Goers Need a Multivitamin? What You Actually Need
 seo_title: Do Gym-Goers Need a Multivitamin?
 description: Should you take a multivitamin if you work out? When it helps, when it's wasted money, nutrients gym-goers in Nepal often miss, and food sources.
-date: 2027-01-13
+date: 2027-01-22
 category: Supplements
 cover_art: check
 ---

@@ -2,7 +2,7 @@
 title: Tofu vs Soybeans vs Chana: Which Has the Most Protein?
 seo_title: Tofu vs Soybeans vs Chana: Most Protein?
 description: Tofu, soybeans, chana, dal and rajma compared for protein per 100 g and per 100 calories, with easy Nepali ways to eat more of the best ones.
-date: 2027-03-24
+date: 2027-04-30
 category: Diet
 author: suman-limbu
 cover_art: thali

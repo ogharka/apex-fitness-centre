@@ -12,6 +12,9 @@ You can get fit for a trek in Nepal without a single hill nearby. **What a trek 
 
 This plan takes 8 weeks and needs 4 short sessions a week plus one long walk at the weekend. If you have 12 weeks, follow our [Everest Base Camp training plan](../everest-base-camp-trek-training-plan/) instead, which builds up more slowly.
 
+
+![A member training on the leg press at Apex Fitness Centre, Urlabari. Leg strength built in the gym carries you up long trekking climbs](images/apex-member-leg-press.jpg)
+
 ## What a flat-country trekker is missing
 
 People who train on flat ground usually arrive in Nepal with good general fitness, but three gaps:

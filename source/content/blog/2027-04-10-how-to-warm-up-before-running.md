@@ -2,7 +2,7 @@
 title: How to Warm Up Before Running: A 10-Minute Routine
 seo_title: How to Warm Up Before Running (10 Minutes)
 description: A simple 10-minute warm-up before running: easy jog, dynamic drills and strides. Why static stretching is better after, plus a cool-down routine.
-date: 2027-04-10
+date: 2027-05-25
 category: Training
 author: suman-limbu
 image: apex-member-headband-before-workout.jpg

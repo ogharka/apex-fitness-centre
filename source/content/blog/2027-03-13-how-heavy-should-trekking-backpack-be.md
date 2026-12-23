@@ -2,7 +2,7 @@
 title: How Heavy Should Your Trekking Backpack Be in Nepal?
 seo_title: How Heavy Should a Trekking Backpack Be?
 description: How heavy your backpack should be for a Nepal trek, with or without a porter, what to pack, what to leave behind, and how to train with your pack.
-date: 2027-03-13
+date: 2027-04-13
 category: Trekking
 author: suman-limbu
 cover_art: mountain

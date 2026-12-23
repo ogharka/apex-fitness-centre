@@ -2,7 +2,7 @@
 title: Only 4 Weeks Until Your Trek? A Realistic Training Plan
 seo_title: Trek Training in 4 Weeks: A Realistic Plan
 description: Booked a Nepal trek with only four weeks to train? A realistic week-by-week plan, what a month can and cannot change, and how to trek safely.
-date: 2027-03-27
+date: 2027-05-04
 category: Trekking
 author: suman-limbu
 cover_art: shoe

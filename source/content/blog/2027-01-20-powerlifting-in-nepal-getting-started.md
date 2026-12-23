@@ -2,7 +2,7 @@
 title: Powerlifting in Nepal: How to Get Started and Enter Your First Meet
 seo_title: Powerlifting in Nepal: How to Get Started
 description: Powerlifting for Nepali lifters: the three lifts, weight classes, how meets work, Nepal's international results, and a beginner plan to your first meet.
-date: 2027-01-20
+date: 2027-02-02
 category: Competitions
 cover_art: medal
 ---

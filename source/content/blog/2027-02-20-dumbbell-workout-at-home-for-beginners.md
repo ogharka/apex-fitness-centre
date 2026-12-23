@@ -2,7 +2,7 @@
 title: Dumbbell Workout at Home for Beginners (Full Body, 3 Days a Week)
 seo_title: Dumbbell Workout at Home for Beginners
 description: A simple full-body dumbbell workout for beginners at home: 6 exercises, 3 days a week, how heavy to go, and how to progress over 8 weeks.
-date: 2027-02-20
+date: 2027-03-12
 category: Training
 author: suman-limbu
 image: apex-member-dumbbell-bench-press-flat.jpg

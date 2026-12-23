@@ -2,7 +2,7 @@
 title: How to Use Trekking Poles: Length, Technique and Real Benefits
 seo_title: How to Use Trekking Poles (Length and Technique)
 description: How to set trekking pole length, hold the straps, and use poles uphill, downhill and on stone steps, plus what research says about poles and your knees.
-date: 2027-04-03
+date: 2027-05-14
 category: Trekking
 author: suman-limbu
 cover_art: mountain

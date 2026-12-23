@@ -311,3 +311,4 @@ header.top nav a{white-space:nowrap}
 @media(max-width:560px){.brand img{height:40px}}
 .btn.gold:hover{background:#f12c45;border-color:#f12c45}
 .add:hover,.add.done{background:#f12c45;color:#fff}
+.goals.four{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:1020px){.goals.four{grid-template-columns:1fr 1fr}}@media(max-width:560px){.goals.four{grid-template-columns:1fr}}

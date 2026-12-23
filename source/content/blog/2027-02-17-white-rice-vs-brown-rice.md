@@ -2,7 +2,7 @@
 title: White Rice vs Brown Rice: Which Is Better for Weight Loss?
 seo_title: White Rice vs Brown Rice for Weight Loss
 description: White rice vs brown rice compared: calories, protein and fibre per cup, which is better for weight loss, and how to keep eating bhat while you lose fat.
-date: 2027-02-17
+date: 2027-03-09
 category: Diet
 author: suman-limbu
 cover_art: thali

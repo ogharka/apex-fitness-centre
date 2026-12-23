@@ -2,7 +2,7 @@
 title: Vitamin D for Gym-Goers: Why It Matters and How to Get Enough in Nepal
 seo_title: Vitamin D for Gym-Goers in Nepal
 description: Low vitamin D is common even in sunny countries. Why it matters for muscles and bones, signs of deficiency, sun and food sources in Nepal, and testing.
-date: 2027-02-01
+date: 2027-02-16
 category: Supplements
 cover_art: clock
 ---

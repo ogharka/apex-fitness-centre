@@ -2,7 +2,7 @@
 title: How to Open a Gym in Nepal: Steps, Registration, Costs and Lessons
 seo_title: How to Open a Gym in Nepal: Steps & Costs
 description: Opening a gym in Nepal: location, registration, PAN, equipment, staff, pricing and running costs, with real setup photos.
-date: 2027-02-13
+date: 2027-03-02
 category: Fitness careers
 cover_photo: apex-setup-machines-wrapped.jpg
 image_alt: Gym machines still wrapped in plastic during the setup of Apex Fitness Centre

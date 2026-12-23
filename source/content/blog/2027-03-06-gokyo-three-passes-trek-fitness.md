@@ -2,7 +2,7 @@
 title: Everest Three Passes and Gokyo Trek: How Fit Do You Need to Be?
 seo_title: Three Passes Trek Fitness: How Fit Do You Need to Be?
 description: How hard the Everest Three Passes and Gokyo treks are, the altitudes of Kongma La, Cho La and Renjo La, and a 12-week training plan.
-date: 2027-03-06
+date: 2027-04-02
 category: Trekking
 author: suman-limbu
 cover_art: mountain
